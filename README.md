@@ -1,16 +1,102 @@
-# React + Vite
+# KrypTic
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+KrypTic is a full-stack password manager built with the MERN stack that allows users to securely store and manage their website credentials through a clean and responsive interface.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Store website credentials
+- View saved passwords in a structured table
+- Copy website URL, username, and password with one click
+- Show/Hide password while entering
+- Edit existing credentials
+- Delete saved credentials
+- Toast notifications for user actions
+- MongoDB database integration
+- RESTful API built with Express.js
+- Responsive UI with Tailwind CSS
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Frontend
+- React
+- Vite
+- Tailwind CSS
+- Axios
+- React Toastify
+- Lord Icons
 
-## Expanding the Oxlint configuration
+### Backend
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Installation
+
+### Clone the repository
+
+```bash
+git clone <repository-url>
+cd kryptic
+```
+
+### Install dependencies
+
+Frontend
+
+```bash
+cd client
+npm install
+```
+
+Backend
+
+```bash
+cd server
+npm install
+```
+
+### Start the application
+
+Backend
+
+```bash
+npm run dev
+```
+
+Frontend
+
+```bash
+npm run dev
+```
+
+## Project Structure
+
+```
+client/
+├── src/
+│   ├── components/
+│   ├── pages/
+│   └── App.jsx
+
+server/
+├── controllers/
+├── models/
+├── routes/
+├── config/
+└── server.js
+```
+
+## Future Improvements
+
+- User Authentication with JWT
+- Password Encryption
+- Search and Filter
+- Password Generator
+- Category-wise Organization
+- Dark Mode
+- Cloud Deployment
+
+## License
+
+This project is licensed under the MIT License.
